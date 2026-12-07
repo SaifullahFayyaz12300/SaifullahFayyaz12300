@@ -1,16 +1,26 @@
-## Hi there 👋
+# Saifullah Fayyaz
 
-<!--
-**SaifullahFayyaz12300/SaifullahFayyaz12300** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Science student · Python developer · Open-source contributor**
+Abbottabad, Pakistan
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science student at COMSATS University Islamabad, Abbottabad Campus, and a Python developer focused on open-source software. I contribute bug fixes and regression tests to widely used Python libraries, and I'm building a sustained record of real, reviewed contributions across the ecosystem.
+
+## What I work with
+
+- **Language:** Python
+- **Areas:** library internals, bug fixing, parsing and data-handling code, regression testing with pytest
+- **Tools:** Git, GitHub
+
+## Open-source contributions
+
+- **python-dateutil** — [Raise ParserError for undecodable bytes input](https://github.com/dateutil/dateutil/pull/1700) (fixes [#1358](https://github.com/dateutil/dateutil/issues/1358))
+
+## Current focus
+
+Contributing consistently to mature, OSI-licensed Python projects — small, well-tested pull requests that solve real reported issues.
+
+## Get in touch
+
+- GitHub: [@SaifullahFayyaz12300](https://github.com/SaifullahFayyaz12300)
