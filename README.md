@@ -16,6 +16,7 @@ I'm a Computer Science student at COMSATS University Islamabad, Abbottabad Campu
 ## Open-source contributions
 
 - **python-dateutil** — [Raise ParserError for undecodable bytes input](https://github.com/dateutil/dateutil/pull/1700) (fixes [#1358](https://github.com/dateutil/dateutil/issues/1358))
+- **Babel** — [Ignore placeholder Plural-Forms values in catalog headers](https://github.com/python-babel/babel/pull/1545) (fixes [#1154](https://github.com/python-babel/babel/issues/1154))
 
 ## Current focus
 
