@@ -17,6 +17,7 @@ I'm a Computer Science student at COMSATS University Islamabad, Abbottabad Campu
 
 - **python-dateutil** — [Raise ParserError for undecodable bytes input](https://github.com/dateutil/dateutil/pull/1700) (fixes [#1358](https://github.com/dateutil/dateutil/issues/1358))
 - **Babel** — [Ignore placeholder Plural-Forms values in catalog headers](https://github.com/python-babel/babel/pull/1545) (fixes [#1154](https://github.com/python-babel/babel/issues/1154))
+- **Moto** — [Cognito IDP: allow configuring the issuer base URL](https://github.com/getmoto/moto/pull/10670) (fixes [#10570](https://github.com/getmoto/moto/issues/10570))
 
 ## Current focus
 
