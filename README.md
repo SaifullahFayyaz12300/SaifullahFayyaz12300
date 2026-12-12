@@ -15,6 +15,7 @@ I'm a Computer Science student at COMSATS University Islamabad, Abbottabad Campu
 
 ## Open-source contributions
 
+- **Moto** — [SQS: expire earlier FIFO receipt handles on DeleteMessage](https://github.com/getmoto/moto/pull/10712) (fixes [#10709](https://github.com/getmoto/moto/issues/10709))
 - **Moto** — [Route53: return zones owned by other accounts in list_hosted_zones_by_vpc, and support MaxItems pagination](https://github.com/getmoto/moto/pull/10707) (fixes [#10698](https://github.com/getmoto/moto/issues/10698))
 - **Moto** — [S3: support ListBuckets pagination with ContinuationToken](https://github.com/getmoto/moto/pull/10704) (fixes [#10696](https://github.com/getmoto/moto/issues/10696))
 - **python-dateutil** — [Parse CJK date markers 年/月/日 (and time markers 時/分/秒)](https://github.com/dateutil/dateutil/pull/1701) (fixes [#1383](https://github.com/dateutil/dateutil/issues/1383))
