@@ -1,0 +1,32 @@
+# Saifullah Fayyaz
+
+**Computer Science student · Python developer · Open-source contributor**
+Abbottabad, Pakistan
+
+## About me
+
+I'm a Computer Science student at COMSATS University Islamabad, Abbottabad Campus, and a Python developer focused on open-source software. I contribute bug fixes and regression tests to widely used Python libraries, and I'm building a sustained record of real, reviewed contributions across the ecosystem.
+
+## What I work with
+
+- **Language:** Python
+- **Areas:** library internals, bug fixing, parsing and data-handling code, regression testing with pytest
+- **Tools:** Git, GitHub
+
+## Open-source contributions
+
+- **Moto** — [SQS: expire earlier FIFO receipt handles on DeleteMessage](https://github.com/getmoto/moto/pull/10712) (fixes [#10709](https://github.com/getmoto/moto/issues/10709))
+- **Moto** — [Route53: return zones owned by other accounts in list_hosted_zones_by_vpc, and support MaxItems pagination](https://github.com/getmoto/moto/pull/10707) (fixes [#10698](https://github.com/getmoto/moto/issues/10698))
+- **Moto** — [S3: support ListBuckets pagination with ContinuationToken](https://github.com/getmoto/moto/pull/10704) (fixes [#10696](https://github.com/getmoto/moto/issues/10696))
+- **python-dateutil** — [Parse CJK date markers 年/月/日 (and time markers 時/分/秒)](https://github.com/dateutil/dateutil/pull/1701) (fixes [#1383](https://github.com/dateutil/dateutil/issues/1383))
+- **python-dateutil** — [Raise ParserError for undecodable bytes input](https://github.com/dateutil/dateutil/pull/1700) (fixes [#1358](https://github.com/dateutil/dateutil/issues/1358))
+- **Babel** — [Ignore placeholder Plural-Forms values in catalog headers](https://github.com/python-babel/babel/pull/1545) (fixes [#1154](https://github.com/python-babel/babel/issues/1154))
+- **Moto** — [Cognito IDP: allow configuring the issuer base URL](https://github.com/getmoto/moto/pull/10670) (fixes [#10570](https://github.com/getmoto/moto/issues/10570))
+
+## Current focus
+
+Contributing consistently to mature, OSI-licensed Python projects — small, well-tested pull requests that solve real reported issues.
+
+## Get in touch
+
+- GitHub: [@SaifullahFayyaz12300](https://github.com/SaifullahFayyaz12300)
