@@ -15,6 +15,7 @@ I'm a Computer Science student at COMSATS University Islamabad, Abbottabad Campu
 
 ## Open-source contributions
 
+- **h2** — [Raise FlowControlError for empty DATA without END_STREAM when window is not positive](https://github.com/python-hyper/h2/pull/1375) (fixes [#1370](https://github.com/python-hyper/h2/issues/1370))
 - **Scapy** — [PNIO RPC: compute NDR length fields for stacked payload](https://github.com/secdev/scapy/pull/5342) (fixes [#3843](https://github.com/secdev/scapy/issues/3843))
 - **Moto** — [SQS: expire earlier FIFO receipt handles on DeleteMessage](https://github.com/getmoto/moto/pull/10712) (fixes [#10709](https://github.com/getmoto/moto/issues/10709))
 - **Moto** — [Route53: return zones owned by other accounts in list_hosted_zones_by_vpc, and support MaxItems pagination](https://github.com/getmoto/moto/pull/10707) (fixes [#10698](https://github.com/getmoto/moto/issues/10698))
