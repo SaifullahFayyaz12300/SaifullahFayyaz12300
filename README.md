@@ -16,6 +16,7 @@ I'm a Computer Science student at COMSATS University Islamabad, Abbottabad Campu
 ## Open-source contributions
 
 - **eyeD3** — [Allow clearing bpm, play_count and URL tags by assigning None](https://github.com/nicfit/eyeD3/pull/724) (fixes [#611](https://github.com/nicfit/eyeD3/issues/611))
+- **eyeD3** — [Return frames from getAllFrames() in file order](https://github.com/nicfit/eyeD3/pull/726) (fixes [#524](https://github.com/nicfit/eyeD3/issues/524))
 - **PyASN1** — [Raise PyAsn1Error for excessive SEQUENCE components; decode empty nested SEQUENCE](https://github.com/pyasn1/pyasn1/pull/139) (fixes [#138](https://github.com/pyasn1/pyasn1/issues/138))
 - **h2** — [Raise FlowControlError for empty DATA without END_STREAM when window is not positive](https://github.com/python-hyper/h2/pull/1375) (fixes [#1370](https://github.com/python-hyper/h2/issues/1370))
 - **Scapy** — [PNIO RPC: compute NDR length fields for stacked payload](https://github.com/secdev/scapy/pull/5342) (fixes [#3843](https://github.com/secdev/scapy/issues/3843))
