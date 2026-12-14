@@ -15,6 +15,7 @@ I'm a Computer Science student at COMSATS University Islamabad, Abbottabad Campu
 
 ## Open-source contributions
 
+- **argcomplete** — [Only complete the first unfilled optional positional argument](https://github.com/kislyuk/argcomplete/pull/618) (fixes [#221](https://github.com/kislyuk/argcomplete/issues/221))
 - **eyeD3** — [Allow clearing bpm, play_count and URL tags by assigning None](https://github.com/nicfit/eyeD3/pull/724) (fixes [#611](https://github.com/nicfit/eyeD3/issues/611))
 - **eyeD3** — [Return frames from getAllFrames() in file order](https://github.com/nicfit/eyeD3/pull/726) (fixes [#524](https://github.com/nicfit/eyeD3/issues/524))
 - **PyASN1** — [Raise PyAsn1Error for excessive SEQUENCE components; decode empty nested SEQUENCE](https://github.com/pyasn1/pyasn1/pull/139) (fixes [#138](https://github.com/pyasn1/pyasn1/issues/138))
