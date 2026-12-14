@@ -15,6 +15,7 @@ I'm a Computer Science student at COMSATS University Islamabad, Abbottabad Campu
 
 ## Open-source contributions
 
+- **sorl-thumbnail** — [Flatten transparent JPEG thumbnails by default](https://github.com/mariocesar/sorl-thumbnail/pull/863) (fixes [#858](https://github.com/mariocesar/sorl-thumbnail/issues/858))
 - **argcomplete** — [Only complete the first unfilled optional positional argument](https://github.com/kislyuk/argcomplete/pull/618) (fixes [#221](https://github.com/kislyuk/argcomplete/issues/221))
 - **eyeD3** — [Allow clearing bpm, play_count and URL tags by assigning None](https://github.com/nicfit/eyeD3/pull/724) (fixes [#611](https://github.com/nicfit/eyeD3/issues/611))
 - **eyeD3** — [Return frames from getAllFrames() in file order](https://github.com/nicfit/eyeD3/pull/726) (fixes [#524](https://github.com/nicfit/eyeD3/issues/524))
