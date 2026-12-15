@@ -15,6 +15,7 @@ I'm a Computer Science student at COMSATS University Islamabad, Abbottabad Campu
 
 ## Open-source contributions
 
+- **asn1crypto** — [Recognize the IANA-registered OID for cms_algorithm_protection](https://github.com/wbond/asn1crypto/pull/320) (fixes [#314](https://github.com/wbond/asn1crypto/issues/314))
 - **Dynaconf** — [Keep falsy Redis values when refreshing a single key](https://github.com/dynaconf/dynaconf/pull/1491) (fixes [#1490](https://github.com/dynaconf/dynaconf/issues/1490))
 - **sorl-thumbnail** — [Flatten transparent JPEG thumbnails by default](https://github.com/mariocesar/sorl-thumbnail/pull/863) (fixes [#858](https://github.com/mariocesar/sorl-thumbnail/issues/858))
 - **argcomplete** — [Only complete the first unfilled optional positional argument](https://github.com/kislyuk/argcomplete/pull/618) (fixes [#221](https://github.com/kislyuk/argcomplete/issues/221))
