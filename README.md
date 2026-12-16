@@ -15,6 +15,7 @@ I'm a Computer Science student at COMSATS University Islamabad, Abbottabad Campu
 
 ## Open-source contributions
 
+- **PyJWT** — [Reject duplicate JSON member names in header and payload](https://github.com/jpadilla/pyjwt/pull/1304) (fixes [#1301](https://github.com/jpadilla/pyjwt/issues/1301))
 - **asn1crypto** — [Recognize the IANA-registered OID for cms_algorithm_protection](https://github.com/wbond/asn1crypto/pull/320) (fixes [#314](https://github.com/wbond/asn1crypto/issues/314))
 - **Dynaconf** — [Keep falsy Redis values when refreshing a single key](https://github.com/dynaconf/dynaconf/pull/1491) (fixes [#1490](https://github.com/dynaconf/dynaconf/issues/1490))
 - **sorl-thumbnail** — [Flatten transparent JPEG thumbnails by default](https://github.com/mariocesar/sorl-thumbnail/pull/863) (fixes [#858](https://github.com/mariocesar/sorl-thumbnail/issues/858))
