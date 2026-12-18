@@ -15,6 +15,7 @@ I'm a Computer Science student at COMSATS University Islamabad, Abbottabad Campu
 
 ## Open-source contributions
 
+- **drf-spectacular** — [Do not retain the last view on the @extend_schema schema class](https://github.com/tfranzel/drf-spectacular/pull/1571) (fixes [#1569](https://github.com/tfranzel/drf-spectacular/issues/1569))
 - **moto** — [DynamoDB: raise ValidationException for null key values](https://github.com/getmoto/moto/pull/10728) (fixes [#10725](https://github.com/getmoto/moto/issues/10725))
 - **PyJWT** — [Reject duplicate JSON member names in header and payload](https://github.com/jpadilla/pyjwt/pull/1304) (fixes [#1301](https://github.com/jpadilla/pyjwt/issues/1301))
 - **asn1crypto** — [Recognize the IANA-registered OID for cms_algorithm_protection](https://github.com/wbond/asn1crypto/pull/320) (fixes [#314](https://github.com/wbond/asn1crypto/issues/314))
