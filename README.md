@@ -15,6 +15,7 @@ I'm a Computer Science student at COMSATS University Islamabad, Abbottabad Campu
 
 ## Open-source contributions
 
+- **inflection** — [Do not strip the final s from -ous adjectives in singularize](https://github.com/jpvanhal/inflection/pull/97) (fixes [#71](https://github.com/jpvanhal/inflection/issues/71))
 - **recurring-ical-events** — [Do not invent DTSTART for a DUE-only VTODO](https://github.com/PyCalendar/recurring-ical-events/pull/324) (fixes [#323](https://github.com/PyCalendar/recurring-ical-events/issues/323))
 - **h2** — [Reject ordinary CONNECT without an :authority host and port](https://github.com/python-hyper/h2/pull/1379) (fixes [#1378](https://github.com/python-hyper/h2/issues/1378))
 - **drf-spectacular** — [Do not retain the last view on the @extend_schema schema class](https://github.com/tfranzel/drf-spectacular/pull/1571) (fixes [#1569](https://github.com/tfranzel/drf-spectacular/issues/1569))
