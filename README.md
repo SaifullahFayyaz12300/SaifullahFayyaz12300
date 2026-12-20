@@ -15,6 +15,7 @@ I'm a Computer Science student at COMSATS University Islamabad, Abbottabad Campu
 
 ## Open-source contributions
 
+- **python-benedict** — [Fix `from_cli` rejecting `--key=value` options](https://github.com/fabiocaccamo/python-benedict/pull/703)
 - **inflection** — [Do not strip the final s from -ous adjectives in singularize](https://github.com/jpvanhal/inflection/pull/97) (fixes [#71](https://github.com/jpvanhal/inflection/issues/71))
 - **recurring-ical-events** — [Do not invent DTSTART for a DUE-only VTODO](https://github.com/PyCalendar/recurring-ical-events/pull/324) (fixes [#323](https://github.com/PyCalendar/recurring-ical-events/issues/323))
 - **h2** — [Reject ordinary CONNECT without an :authority host and port](https://github.com/python-hyper/h2/pull/1379) (fixes [#1378](https://github.com/python-hyper/h2/issues/1378))
