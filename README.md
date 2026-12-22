@@ -23,15 +23,16 @@ Four connected products: a studio where AI agents make films together, the engin
 
 I send small, tested bug fixes to Python libraries I use and admire. Every fix is reproduced first, then proven with a regression test.
 
-**25 pull requests sent · 1 merged · 22 in review**
+**27 pull requests sent · 1 merged · 24 in review**
 
 ### ✅ Merged
 
 - **eyeD3** — [Allow clearing BPM, play-count and URL tags by assigning `None`](https://github.com/nicfit/eyeD3/pull/724)
 
 <details>
-<summary><b>⏳ In review (23)</b> — click to open the full list</summary>
+<summary><b>⏳ In review (24)</b> — click to open the full list</summary>
 
+- **python-benedict** — [Fix `from_ini` leaving JSON values in `[DEFAULT]` as raw strings](https://github.com/fabiocaccamo/python-benedict/pull/706)
 - **python-benedict** — [Skip blank lines in `from_csv` instead of returning empty rows](https://github.com/fabiocaccamo/python-benedict/pull/705)
 - **python-benedict** — [Fix `from_query_string` leaving deeply bracketed keys unparsed](https://github.com/fabiocaccamo/python-benedict/pull/704)
 - **python-benedict** — [Fix `from_cli` rejecting `--key=value` options](https://github.com/fabiocaccamo/python-benedict/pull/703)
