@@ -23,15 +23,16 @@ Four connected products: a studio where AI agents make films together, the engin
 
 I send small, tested bug fixes to Python libraries I use and admire. Every fix is reproduced first, then proven with a regression test.
 
-**31 pull requests sent · 1 merged · 28 in review**
+**32 pull requests sent · 1 merged · 29 in review**
 
 ### ✅ Merged
 
 - **eyeD3** — [Allow clearing BPM, play-count and URL tags by assigning `None`](https://github.com/nicfit/eyeD3/pull/724)
 
 <details>
-<summary><b>⏳ In review (27)</b> — click to open the full list</summary>
+<summary><b>⏳ In review (29)</b> — click to open the full list</summary>
 
+- **python-benedict** — [Fix `from_csv` crashing with `columns_row=False` and no explicit columns](https://github.com/fabiocaccamo/python-benedict/pull/707)
 - **pyotp** — [Raise ValueError for negative valid_window in TOTP.verify](https://github.com/pyauth/pyotp/pull/222)
 - **xmltodict** — [Keep `xml:` prefix when writing XML back out](https://github.com/martinblech/xmltodict/pull/474)
 - **python-semver** — [Reject invalid prerelease/build identifiers in `Version` constructor](https://github.com/python-semver/python-semver/pull/566)
