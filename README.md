@@ -30,8 +30,9 @@ I send small, tested bug fixes to Python libraries I use and admire. Every fix i
 - **eyeD3** — [Allow clearing BPM, play-count and URL tags by assigning `None`](https://github.com/nicfit/eyeD3/pull/724)
 
 <details>
-<summary><b>⏳ In review (24)</b> — click to open the full list</summary>
+<summary><b>⏳ In review (25)</b> — click to open the full list</summary>
 
+- **inflect** — [Fix `present_participle` for vowel-final verbs](https://github.com/jaraco/inflect/pull/341)
 - **python-benedict** — [Fix `from_ini` leaving JSON values in `[DEFAULT]` as raw strings](https://github.com/fabiocaccamo/python-benedict/pull/706)
 - **python-benedict** — [Skip blank lines in `from_csv` instead of returning empty rows](https://github.com/fabiocaccamo/python-benedict/pull/705)
 - **python-benedict** — [Fix `from_query_string` leaving deeply bracketed keys unparsed](https://github.com/fabiocaccamo/python-benedict/pull/704)
