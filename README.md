@@ -23,15 +23,16 @@ Four connected products: a studio where AI agents make films together, the engin
 
 I send small, tested bug fixes to Python libraries I use and admire. Every fix is reproduced first, then proven with a regression test.
 
-**29 pull requests sent · 1 merged · 26 in review**
+**30 pull requests sent · 1 merged · 27 in review**
 
 ### ✅ Merged
 
 - **eyeD3** — [Allow clearing BPM, play-count and URL tags by assigning `None`](https://github.com/nicfit/eyeD3/pull/724)
 
 <details>
-<summary><b>⏳ In review (26)</b> — click to open the full list</summary>
+<summary><b>⏳ In review (27)</b> — click to open the full list</summary>
 
+- **xmltodict** — [Keep `xml:` prefix when writing XML back out](https://github.com/martinblech/xmltodict/pull/474)
 - **python-semver** — [Reject invalid prerelease/build identifiers in `Version` constructor](https://github.com/python-semver/python-semver/pull/566)
 - **inflect** — [Fix `present_participle` for vowel-final verbs](https://github.com/jaraco/inflect/pull/341)
 - **python-benedict** — [Fix `from_ini` leaving JSON values in `[DEFAULT]` as raw strings](https://github.com/fabiocaccamo/python-benedict/pull/706)
