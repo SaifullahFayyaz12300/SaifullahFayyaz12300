@@ -23,7 +23,7 @@ Four connected products: a studio where AI agents make films together, the engin
 
 I send small, tested bug fixes to Python libraries I use and admire. Every fix is reproduced first, then proven with a regression test.
 
-**30 pull requests sent · 1 merged · 27 in review**
+**31 pull requests sent · 1 merged · 28 in review**
 
 ### ✅ Merged
 
@@ -32,6 +32,7 @@ I send small, tested bug fixes to Python libraries I use and admire. Every fix i
 <details>
 <summary><b>⏳ In review (27)</b> — click to open the full list</summary>
 
+- **pyotp** — [Raise ValueError for negative valid_window in TOTP.verify](https://github.com/pyauth/pyotp/pull/222)
 - **xmltodict** — [Keep `xml:` prefix when writing XML back out](https://github.com/martinblech/xmltodict/pull/474)
 - **python-semver** — [Reject invalid prerelease/build identifiers in `Version` constructor](https://github.com/python-semver/python-semver/pull/566)
 - **inflect** — [Fix `present_participle` for vowel-final verbs](https://github.com/jaraco/inflect/pull/341)
