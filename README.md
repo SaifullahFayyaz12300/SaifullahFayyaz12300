@@ -1,49 +1,25 @@
-<div align="center">
-
 # Saifullah Fayyaz
 
-**`python · ai agents · code-made video · open source`**
+CS student at COMSATS Abbottabad. I build tools for making films with AI agents, and I fix bugs in Python libraries.
 
-Computer Science @ COMSATS Abbottabad, Pakistan
+Most of my time goes into four connected projects:
 
-[![PyPI](https://img.shields.io/pypi/v/skill-pack?style=flat-square&label=skill-pack&color=3776AB)](https://pypi.org/project/skill-pack/)
-[![Studio demo](https://img.shields.io/badge/studio--chat-live%20demo-111111?style=flat-square&logo=github)](https://saifullahfayyaz12300.github.io/studio-chat/)
-[![PRs](https://img.shields.io/badge/open%20source-40%20sent%20·%202%20merged-2ea44f?style=flat-square&logo=github)](https://github.com/pulls?q=is%3Apr+author%3ASaifullahFayyaz12300)
+- **[studio-chat](https://github.com/SaifullahFayyaz12300/studio-chat)** ([demo](https://saifullahfayyaz12300.github.io/studio-chat/)) — a chat studio where a small crew of named agents (Boss, Vision, Lens, Cut, Memory, Judge) plans a film together. Bring your own API key; it stays in your browser.
+- **[reelcrew](https://github.com/SaifullahFayyaz12300/reelcrew)** — the render engine under it. HTML scenes in, MP4 out, with captions, audio tracks and scene checks.
+- **[filmmaking-skills](https://github.com/SaifullahFayyaz12300/filmmaking-skills)** — 42 skills I wrote for AI assistants doing film work. The first one is about saving generation credits; the rest cover continuity, camera, lighting and editing.
+- **[skillpack](https://github.com/SaifullahFayyaz12300/skillpack)** — packages and installs those skills. On PyPI as [`skill-pack`](https://pypi.org/project/skill-pack/).
 
-</div>
+## Open source
 
-```python
-class Saifullah:
-    stack   = ["Python", "JavaScript", "pytest", "FFmpeg", "Git"]
-    builds  = ["AI agent crews", "code-video engines", "skill tooling"]
-    rule    = "reproduce first, regression test always, ship small"
-    now     = "100 merged open-source PRs — 2 down, 98 to go"
-```
+I'm working through Python libraries fixing small bugs properly: reproduce it on current main, write a test that fails, fix it, test passes. 40 pull requests sent so far, 2 merged.
 
-## `~/products` — one system, four parts
+Merged:
 
-A studio where AI agents make films together, the engine that renders them, the skills they follow, and the tool that ships those skills. Code open, keys private: bring your own API key, it never leaves your browser.
-
-| | Product | What it does |
-|---|---|---|
-| 🎬 | **[studio-chat](https://github.com/SaifullahFayyaz12300/studio-chat)** · [live demo](https://saifullahfayyaz12300.github.io/studio-chat/) | Named AI crew — Boss, Vision, Lens, Cut, Memory, Judge — planning a film in a live studio window |
-| 🎞️ | **[reelcrew](https://github.com/SaifullahFayyaz12300/reelcrew)** | HTML scene in, MP4 out — timeline, captions, audio, GIF/WebP/APNG export, scene QC |
-| 📓 | **[filmmaking-skills](https://github.com/SaifullahFayyaz12300/filmmaking-skills)** | 42 filmmaking skills for AI assistants — credit-saving first, then continuity, camera, light, edit |
-| 📦 | **[skillpack](https://github.com/SaifullahFayyaz12300/skillpack)** · [`pip install skill-pack`](https://pypi.org/project/skill-pack/) | Package, validate, find and install reusable AI skills from GitHub |
-
-## `~/open-source` — tested fixes, sent daily
-
-Small bug fixes to Python libraries. Every one reproduced on current main, proven with a regression test that fails before and passes after.
-
-**40 sent · 2 merged · 36 in review**
-
-### ✅ Merged
-
-- **Pyro5** — [Fix `URI.__hash__` for PYROMETA URIs](https://github.com/irmen/Pyro5/pull/122) — merged in ~8.5 hours
-- **eyeD3** — [Allow clearing BPM, play-count and URL tags by assigning `None`](https://github.com/nicfit/eyeD3/pull/724)
+- **Pyro5** — [fix `URI.__hash__` for PYROMETA URIs](https://github.com/irmen/Pyro5/pull/122)
+- **eyeD3** — [allow clearing BPM, play-count and URL tags with `None`](https://github.com/nicfit/eyeD3/pull/724)
 
 <details>
-<summary><b>⏳ In review (36)</b> — full list</summary>
+<summary>In review (36)</summary>
 
 - **cadquery** — [Fix stale BiDict inverse entries on reassignment](https://github.com/CadQuery/cadquery/pull/2165)
 - **mne-python** — [Fix `split_list` dropping the final piece when `idx=False`](https://github.com/mne-tools/mne-python/pull/14769)
@@ -84,19 +60,6 @@ Small bug fixes to Python libraries. Every one reproduced on current main, prove
 
 </details>
 
-## `~/stack`
+## Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-**Focus:** AI agents · deterministic code-video · Python internals · bug fixing with proof
-
-<div align="center">
-
-`$ pip install skill-pack` · [try the studio](https://saifullahfayyaz12300.github.io/studio-chat/) · [@SaifullahFayyaz12300](https://github.com/SaifullahFayyaz12300)
-
-</div>
+Python, JavaScript, pytest, FFmpeg, Git. Currently interested in deterministic code-rendered video and how far agent crews can be pushed before a human has to step in.
