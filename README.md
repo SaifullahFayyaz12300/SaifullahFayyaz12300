@@ -11,16 +11,20 @@ Most of my time goes into four connected projects:
 
 ## Open source
 
-I'm working through Python libraries fixing small bugs properly: reproduce it on current main, write a test that fails, fix it, test passes. 40 pull requests sent so far, 2 merged.
+I'm working through Python libraries fixing small bugs properly: reproduce it on current main, write a test that fails, fix it, test passes. 54 pull requests sent so far, 5 merged.
 
 Merged:
 
 - **Pyro5** — [fix `URI.__hash__` for PYROMETA URIs](https://github.com/irmen/Pyro5/pull/122)
 - **eyeD3** — [allow clearing BPM, play-count and URL tags with `None`](https://github.com/nicfit/eyeD3/pull/724)
+- **whois** — [fix `extract_domain` for URLs with port, query, or fragment](https://github.com/richardpenman/whois/pull/329)
+- **asyncssh** — [reject malformed absolute times in `parse_abs_time`](https://github.com/ronf/asyncssh/pull/872)
+- **niworkflows** — [do not eat trailing g/z characters in `splitext`](https://github.com/nipreps/niworkflows/pull/1105)
 
 <details>
-<summary>In review (36)</summary>
+<summary>In review (48)</summary>
 
+- **poco** — [Normalize the Compose project name so dotted directory names work](https://github.com/shiwaforce/poco/pull/94)
 - **cadquery** — [Fix stale BiDict inverse entries on reassignment](https://github.com/CadQuery/cadquery/pull/2165)
 - **mne-python** — [Fix `split_list` dropping the final piece when `idx=False`](https://github.com/mne-tools/mne-python/pull/14769)
 - **ConfigSpace** — [Fix inverted `ForbiddenLessThanEqualsClause` array mask](https://github.com/automl/ConfigSpace/pull/449)
