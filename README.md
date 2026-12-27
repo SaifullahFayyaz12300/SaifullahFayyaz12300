@@ -11,10 +11,11 @@ Most of my time goes into four connected projects:
 
 ## Open source
 
-I'm working through Python libraries fixing small bugs properly: reproduce it on current main, write a test that fails, fix it, test passes. 54 pull requests sent so far, 5 merged.
+I'm working through Python libraries fixing small bugs properly: reproduce it on current main, write a test that fails, fix it, test passes. 56 pull requests sent so far, 6 merged.
 
 Merged:
 
+- **Pyro5** — [reject trailing garbage in IPv6 URIs](https://github.com/irmen/Pyro5/pull/123)
 - **Pyro5** — [fix `URI.__hash__` for PYROMETA URIs](https://github.com/irmen/Pyro5/pull/122)
 - **eyeD3** — [allow clearing BPM, play-count and URL tags with `None`](https://github.com/nicfit/eyeD3/pull/724)
 - **whois** — [fix `extract_domain` for URLs with port, query, or fragment](https://github.com/richardpenman/whois/pull/329)
@@ -22,8 +23,10 @@ Merged:
 - **niworkflows** — [do not eat trailing g/z characters in `splitext`](https://github.com/nipreps/niworkflows/pull/1105)
 
 <details>
-<summary>In review (48)</summary>
+<summary>In review (47)</summary>
 
+- **eyeD3** — [Fix `signedInt162bytes` int16 range bounds](https://github.com/nicfit/eyeD3/pull/747)
+- **synapse** — [Fix `uncnorm` mangling IPv6 literal hosts](https://github.com/vertexproject/synapse/pull/5166)
 - **poco** — [Normalize the Compose project name so dotted directory names work](https://github.com/shiwaforce/poco/pull/94)
 - **cadquery** — [Fix stale BiDict inverse entries on reassignment](https://github.com/CadQuery/cadquery/pull/2165)
 - **mne-python** — [Fix `split_list` dropping the final piece when `idx=False`](https://github.com/mne-tools/mne-python/pull/14769)
@@ -43,10 +46,8 @@ Merged:
 - **python-benedict** — [Fix `from_cli` rejecting `--key=value`](https://github.com/fabiocaccamo/python-benedict/pull/703)
 - **inflection** — [Do not strip final *s* from *-ous* adjectives](https://github.com/jpvanhal/inflection/pull/97)
 - **recurring-ical-events** — [Do not invent DTSTART for a DUE-only VTODO](https://github.com/PyCalendar/recurring-ical-events/pull/324)
-- **h2** — [Reject CONNECT without `:authority`](https://github.com/python-hyper/h2/pull/1379)
 - **h2** — [FlowControlError for empty DATA at negative window](https://github.com/python-hyper/h2/pull/1375)
 - **drf-spectacular** — [Do not retain last view on `@extend_schema` class](https://github.com/tfranzel/drf-spectacular/pull/1571)
-- **moto** — [DynamoDB: ValidationException for null key values](https://github.com/getmoto/moto/pull/10728)
 - **moto** — [SQS: expire earlier FIFO receipt handles](https://github.com/getmoto/moto/pull/10712)
 - **moto** — [Route53: other-account zones + MaxItems pagination](https://github.com/getmoto/moto/pull/10707)
 - **moto** — [S3: ListBuckets pagination with ContinuationToken](https://github.com/getmoto/moto/pull/10704)
