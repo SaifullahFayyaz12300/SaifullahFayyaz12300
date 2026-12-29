@@ -13,8 +13,8 @@ CS student at COMSATS Abbottabad, Pakistan.
 
 ## Open source
 
-I fix small bugs in Python libraries the careful way: reproduce on current main, a test that fails, the fix, the test passes. 62 pull requests sent, 11 merged so far.
+I fix small bugs in Python libraries the careful way: reproduce on current main, a test that fails, the fix, the test passes. 62 pull requests sent, 12 merged so far.
 
-Merged: [python-benedict](https://github.com/fabiocaccamo/python-benedict/pull/703), [python-benedict](https://github.com/fabiocaccamo/python-benedict/pull/705), [python-benedict](https://github.com/fabiocaccamo/python-benedict/pull/706), [whois](https://github.com/richardpenman/whois/pull/334), [whois](https://github.com/richardpenman/whois/pull/332), [whois](https://github.com/richardpenman/whois/pull/329), [Pyro5](https://github.com/irmen/Pyro5/pull/123), [Pyro5](https://github.com/irmen/Pyro5/pull/122), [eyeD3](https://github.com/nicfit/eyeD3/pull/724), [asyncssh](https://github.com/ronf/asyncssh/pull/872), [niworkflows](https://github.com/nipreps/niworkflows/pull/1105).
+Merged: [whois](https://github.com/richardpenman/whois/pull/338), [python-benedict](https://github.com/fabiocaccamo/python-benedict/pull/703), [python-benedict](https://github.com/fabiocaccamo/python-benedict/pull/705), [python-benedict](https://github.com/fabiocaccamo/python-benedict/pull/706), [whois](https://github.com/richardpenman/whois/pull/334), [whois](https://github.com/richardpenman/whois/pull/332), [whois](https://github.com/richardpenman/whois/pull/329), [Pyro5](https://github.com/irmen/Pyro5/pull/123), [Pyro5](https://github.com/irmen/Pyro5/pull/122), [eyeD3](https://github.com/nicfit/eyeD3/pull/724), [asyncssh](https://github.com/ronf/asyncssh/pull/872), [niworkflows](https://github.com/nipreps/niworkflows/pull/1105).
 
 Python, JavaScript, pytest, FFmpeg, Git.
